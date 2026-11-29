@@ -1,0 +1,47 @@
+{
+  "name": "mars3d-react-template",
+  "version": "3.12.0",
+  "description": "Mars3D平台,React最简项目模版",
+  "scripts": {
+    "serve": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@turf/turf": "^7.4.0",
+    "mars3d": "~3.12.2",
+    "mars3d-cesium": "~1.147.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@vitejs/plugin-react": "^6.3.0",
+    "terser": "^5.51.2",
+    "vite": "^8.4.0",
+    "vite-plugin-mars3d": "^4.3.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/marsgis/mars3d-templates.git"
+  },
+  "bugs": {
+    "url": "https://github.com/marsgis/mars3d-templates/issues",
+    "email": "wh@marsgis.cn"
+  },
+  "keywords": [
+    "marsgis",
+    "mars3d",
+    "cesium",
+    "react",
+    "gis"
+  ],
+  "author": "火星科技",
+  "license": "Apache-2.0",
+  "homepage": "http://mars3d.cn",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}

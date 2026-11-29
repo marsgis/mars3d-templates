@@ -1,0 +1,50 @@
+{
+  "name": "mars3d-vue-template",
+  "version": "3.12.0",
+  "description": "Mars3D平台,Vue最简项目模版",
+  "main": "index.js",
+  "scripts": {
+    "serve": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "type": "module",
+  "dependencies": {
+    "@turf/turf": "^7.4.0",
+    "mars3d": "~3.12.2",
+    "mars3d-cesium": "~1.147.0",
+    "vue": "^3.5.46"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@vitejs/plugin-vue": "^6.0.11",
+    "less": "^4.9.1",
+    "terser": "^5.51.2",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.0",
+    "vite-plugin-mars3d": "^4.3.1",
+    "vue-tsc": "^3.3.14"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/marsgis/mars3d-vue-template.git"
+  },
+  "bugs": {
+    "url": "https://github.com/marsgis/mars3d-vue-template/issues",
+    "email": "wh@marsgis.cn"
+  },
+  "keywords": [
+    "marsgis",
+    "mars3d",
+    "cesium",
+    "vue",
+    "gis"
+  ],
+  "author": "火星科技",
+  "license": "Apache-2.0",
+  "homepage": "http://mars3d.cn",
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}

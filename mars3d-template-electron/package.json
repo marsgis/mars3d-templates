@@ -1,0 +1,63 @@
+{
+  "name": "mars3d-electron",
+  "version": "3.12.0",
+  "description": "Mars3D平台,electron桌面程序最简项目模版",
+  "main": "./out/main/index.js",
+  "scripts": {
+    "format": "prettier --write .",
+    "typecheck:node": "tsc --noEmit -p tsconfig.node.json --composite false",
+    "typecheck:web": "vue-tsc --noEmit -p tsconfig.web.json --composite false",
+    "typecheck": "npm run typecheck:node && npm run typecheck:web",
+    "start": "electron-vite preview",
+    "serve": "electron-vite dev",
+    "dev": "electron-vite dev",
+    "build": "npm run typecheck && electron-vite build",
+    "postinstall": "electron-builder install-app-deps",
+    "build:unpack": "npm run build && electron-builder --dir",
+    "build:win": "npm run build && electron-builder --win",
+    "build:mac": "npm run build && electron-builder --mac",
+    "build:linux": "npm run build && electron-builder --linux"
+  },
+  "dependencies": {
+    "@electron-toolkit/preload": "^3.0.2",
+    "@electron-toolkit/utils": "^4.0.0"
+  },
+  "devDependencies": {
+    "@electron-toolkit/tsconfig": "^2.0.0",
+    "@types/node": "^26.6.11",
+    "@vitejs/plugin-vue": "^6.0.11",
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "prettier": "^3.9.10",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.0",
+    "vue": "^3.5.46",
+    "vue-tsc": "^3.3.14"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/marsgis/mars3d-templates.git"
+  },
+  "bugs": {
+    "url": "https://github.com/marsgis/mars3d-templates/issues",
+    "email": "wh@marsgis.cn"
+  },
+  "keywords": [
+    "marsgis",
+    "mars3d",
+    "cesium",
+    "vite",
+    "electron",
+    "vue3",
+    "rollup",
+    "vue",
+    "gis"
+  ],
+  "author": "mars3d",
+  "license": "Apache-2.0",
+  "homepage": "http://mars3d.cn",
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}

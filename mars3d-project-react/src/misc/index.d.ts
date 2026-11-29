@@ -1,0 +1,19 @@
+/**
+ * ts下为window定义全局变量
+ * @copyright mars3d.cn
+ * @author 木遥 2022-01-01
+ */
+import { Map } from "mars3d"
+
+export { }
+declare global {
+  interface Window {
+    _mapInstance: Map // map地图对象
+
+    $alert: any
+    $notify: any
+    $message: any
+    $showLoading: any
+    $hideLoading: any
+  }
+}

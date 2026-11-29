@@ -1,0 +1,34 @@
+{
+  "name": "mars3d-es5-template",
+  "version": "3.12.0",
+  "description": "Mars3D平台, 原生JS最简项目模板（静态页面，无需构建）",
+  "private": true,
+  "scripts": {
+    "serve": "http-server -p 8081 -c-1 ."
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/marsgis/mars3d-templates.git",
+    "directory": "mars3d-template-es5"
+  },
+  "bugs": {
+    "url": "https://github.com/marsgis/mars3d-templates/issues"
+  },
+  "keywords": [
+    "marsgis",
+    "mars3d",
+    "cesium",
+    "es5",
+    "webgl",
+    "gis"
+  ],
+  "author": "火星科技",
+  "license": "Apache-2.0",
+  "homepage": "http://mars3d.cn"
+}

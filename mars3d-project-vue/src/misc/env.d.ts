@@ -1,0 +1,36 @@
+/// <reference types="vite/client" />
+/// <reference types="vite-svg-loader" />
+
+/**
+ * 统一定义ts模块类型
+ * @copyright mars3d.cn
+ * @author 木遥 2022-01-01
+ */
+
+declare module "*.vue" {
+  import type { DefineComponent } from "vue"
+  const component: DefineComponent<object, object, any>
+  export default component
+}
+
+declare module "nprogress" {
+  const nprogress: any
+  export default nprogress
+}
+
+declare module "uuid" {
+  export const v4: any
+}
+
+declare module "mapv" {
+  export const geojson: any
+  export const DataSet: any
+  export const utilCityCenter: any
+  export const utilCurve: any
+}
+
+declare module "kml-geojson" {
+  export const toKml: (geojson: any, options: any) => any
+  export const toGeoJSON: (doc: any) => any
+}
+
