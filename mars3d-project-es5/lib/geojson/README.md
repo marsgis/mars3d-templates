@@ -29,7 +29,7 @@ kml/kmz、shp、超图 iserver json 与 GeoJSON 格式的互相转换工具类�
 ### KML转GeoJSON示例：
 ```js
 //直接加载url
-kgUtil.toGeoJSON('https://data.mars3d.cn/file/kml/NAVWARN.kmz').then((geojoson) => {
+kgUtil.toGeoJSON('https://server.mars3d.cn/mars3d-server/file/vector/kml/bslx.kmz').then((geojoson) => {
   console.log(geojoson) 
 })
 
@@ -39,7 +39,7 @@ kgUtil.toGeoJSON(e.target.files[0]).then((geojoson) => {
 })
 
 //加载kml文档对象
-$.ajax('https://data.mars3d.cn/file/kml/dg8.kml').done(function (xml) {
+$.ajax('https://server.mars3d.cn/mars3d-server/file/vector/kml/dg8.kml').done(function (xml) {
   kgUtil.toGeoJSON(xml).then((geojoson) => {
     console.log(geojoson) 
   })

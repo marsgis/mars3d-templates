@@ -62,7 +62,7 @@ export const mapOptions = {
     }
   },
   templateValues: {
-    dataServer: "http://data.mars3d.cn"
+    dataServer: "https://server.mars3d.cn/mars3d-server"
   },
   terrain: {
     url: "https://server.mars3d.cn/mars3d-server/terrain/dem12/?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
