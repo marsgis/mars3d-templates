@@ -73,7 +73,7 @@ export default withLifeCyle(function (props) {
               mapWork.changeBaseMaps(item.id)
             }}
           >
-            <img className={styles.icon} src={item.options.icon || "//data.mars3d.cn/img/thumbnail/basemap/bingAerial.png"} alt="" />
+            <img className={styles.icon} src={item.options.icon || "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/bing_img.png"} alt="" />
             <span className="title">{item.name}</span>
           </li>
         ))}

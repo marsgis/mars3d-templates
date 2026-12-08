@@ -132,7 +132,7 @@ class App extends React.PureComponent {
       name: "贴地图标",
       position: [116.3, 31.0, 1000],
       style: {
-        image: "//data.mars3d.cn/img/marker/mark-blue.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-blue.png",
         scale: 1,
         horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
         verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
@@ -150,7 +150,7 @@ class App extends React.PureComponent {
         dimensions: new Cesium.Cartesian2(4000.0, 4000.0),
         materialType: mars3d.MaterialType.Image2,
         materialOptions: {
-          image: "//data.mars3d.cn/img/textures/poly-rivers.png",
+          image: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-rivers.png",
           transparent: true,
         },
       },
@@ -224,7 +224,7 @@ class App extends React.PureComponent {
      name: "警车",
       position: [116.4, 30.9, 1000],
       style: {
-        url: "//data.mars3d.cn/gltf/mars/jingche/jingche.gltf",
+        url: "https://server.mars3d.cn/mars3d-server/model/vehicle/policecar.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: 16,
         minimumPixelSize: 100,
       },
@@ -294,7 +294,7 @@ class App extends React.PureComponent {
         // 动画线材质
         materialType: mars3d.MaterialType.LineFlow,
         materialOptions: {
-          image: "//data.mars3d.cn/img/textures/fence.png",
+          image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence.png",
           color: "#00ff00",
           speed: 10,
           axisY: true,
@@ -332,7 +332,7 @@ class App extends React.PureComponent {
       style: {
         materialType: mars3d.MaterialType.Water,
         materialOptions: {
-          normalMap: "//data.mars3d.cn/img/textures/waterNormals.jpg", // 水正常扰动的法线图
+          normalMap: "https://server.mars3d.cn/mars3d-server/file/image/textures/waterNormals.jpg", // 水正常扰动的法线图
           frequency: 8000.0, // 控制波数的数字。
           animationSpeed: 0.02, // 控制水的动画速度的数字。
           amplitude: 5.0, // 控制水波振幅的数字。

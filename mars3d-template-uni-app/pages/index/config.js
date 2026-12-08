@@ -62,11 +62,10 @@ export const mapOptions = {
     }
   },
   templateValues: {
-    dataServer: "http://data.mars3d.cn",
-    gltfServerUrl: "http://data.mars3d.cn/gltf"
+    dataServer: "http://data.mars3d.cn"
   },
   terrain: {
-    url: "http://data.mars3d.cn/terrain",
+    url: "https://server.mars3d.cn/mars3d-server/terrain/dem12/?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     show: true
   },
   basemaps: [
@@ -239,7 +238,7 @@ export const mapOptions = {
       name: "离线影像地图 (供参考)",
       icon: "/img/basemaps/google_img.png",
       type: "xyz",
-      url: "{dataServer}/tile/img/{z}/{x}/{y}.jpg",
+      url: "https://server.mars3d.cn/mars3d-server/xyz/img/{z}/{x}/{y}?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       chinaCRS: "GCJ02",
       maximumLevel: 13
     },
@@ -248,7 +247,7 @@ export const mapOptions = {
       name: "单张图片 (本地离线)",
       icon: "img/basemaps/offline.png",
       type: "image",
-      url: "http://data.mars3d.cn/file/img/world/world.jpg"
+      url: "https://server.mars3d.cn/mars3d-server/file/image/map/world/world.jpg"
     }
   ],
   layers: [

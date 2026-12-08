@@ -23,7 +23,7 @@ export class CanvasBillboard extends mars3d.graphic.BillboardPrimitive {
    * @private
    */
   _addedHook(style) {
-    style.image = "//data.mars3d.cn/img/marker/bg/textPnl.png"
+    style.image = "https://server.mars3d.cn/mars3d-server/file/image/marker/bg/textPnl.png"
     style.label = {
       ...style,
       text: this.style.text,
