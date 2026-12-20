@@ -22,8 +22,9 @@
 
 This repository collects the official [Mars3D](http://mars3d.cn) project templates for different front-end stacks. They all share the same Mars3D SDK features and differ only in framework and project layout.
 
-Two kinds of directories are included:
+The directories fall into three groups.
 
+- **`mars3d-doc-practice`** contains the source code for all 12 industrial park lessons in the Mars3D developer guide.
 - **`mars3d-project-*`** — full-featured base projects (widget architecture, common map tools and demo pages). Good starting points for real applications.
 - **`mars3d-template-*`** — minimal templates with a single 3D globe page and the smallest possible project configuration. Good for evaluating a stack or integrating Mars3D into an existing project.
 
@@ -31,6 +32,7 @@ Two kinds of directories are included:
 
 | Directory | Stack | Description | Dev command | URL |
 | --- | --- | --- | --- | --- |
+| [mars3d-doc-practice](./mars3d-doc-practice/README.md) | Vanilla JS | Developer guide · 12 hands-on industrial park lessons | `npm run dev` | <http://127.0.0.1:8082> |
 | [mars3d-project-es5](./mars3d-project-es5/README.md) | Vanilla JS + gulp | Full base project (ES5 build) | `npm run serve` | <http://localhost:8080> |
 | [mars3d-project-react](./mars3d-project-react/README.md) | React 19 + TypeScript + Vite 8 | Full base project | `npm run dev` | <http://localhost:4002> |
 | [mars3d-project-vue](./mars3d-project-vue/README.md) | Vue 3 + TypeScript + Vite 8 | Full base project | `npm run dev` | <http://localhost:3002> |
@@ -89,6 +91,7 @@ mars3d-templates/
 ├── README.md
 ├── README_EN.md
 ├── .gitignore
+├── mars3d-doc-practice/
 ├── mars3d-project-es5/
 ├── mars3d-project-react/
 ├── mars3d-project-vue/

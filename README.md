@@ -25,15 +25,17 @@
 
 本仓库汇总了 [Mars3D 平台](http://mars3d.cn) 在不同前端技术栈下的项目模板，用于快速搭建三维地球 / 三维 GIS 应用。所有模板共用同一套 Mars3D SDK 能力，区别只在技术栈与工程组织方式。
 
-仓库中的目录分为两类：
+仓库中的目录分为三类。
 
 - **`mars3d-project-*`**：功能完整的基础项目，包含 widget 模块化架构、常用地图工具与业务示例，适合作为实际项目的起点。
 - **`mars3d-template-*`**：最简模板，只保留一个三维地球页面和最小工程配置，适合快速验证技术栈、或集成到已有项目中。
+- **`mars3d-doc-practice`** 是开发文档「项目实战」的配套源码，按工厂园区案例的 12 课组织。
 
 ## 目录一览
 
 | 目录 | 技术栈 | 说明 | 开发启动 | 访问地址 |
 | --- | --- | --- | --- | --- |
+| [mars3d-doc-practice](./mars3d-doc-practice/README.md) | 原生 JS | 文档实战 · 工厂园区 12 课 | `npm run dev` | <http://127.0.0.1:8082> |
 | [mars3d-project-es5](./mars3d-project-es5/README.md) | 原生 JS + gulp | 基础项目（widget 模块化，ES5 构建） | `npm run serve` | <http://localhost:8080> |
 | [mars3d-project-react](./mars3d-project-react/README.md) | React 19 + TypeScript + Vite 8 | 基础项目（React 版） | `npm run dev` | <http://localhost:4002> |
 | [mars3d-project-vue](./mars3d-project-vue/README.md) | Vue 3 + TypeScript + Vite 8 | 基础项目（Vue 版） | `npm run dev` | <http://localhost:3002> |
@@ -101,6 +103,7 @@ mars3d-templates/
 ├── README.md                      # 中文说明（本文件）
 ├── README_EN.md                   # English README
 ├── .gitignore                     # 跨子项目通用的依赖 / 产物忽略规则
+├── mars3d-doc-practice/           # 文档实战 · 工厂园区
 ├── mars3d-project-es5/            # 原生 JS 基础项目
 ├── mars3d-project-react/          # React 基础项目
 ├── mars3d-project-vue/            # Vue 基础项目

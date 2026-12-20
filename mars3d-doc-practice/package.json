@@ -1,0 +1,21 @@
+{
+  "name": "mars3d-doc-practice",
+  "description": "Mars3D 文档实战 · 工厂园区",
+  "private": true,
+  "scripts": {
+    "dev": "http-server -a 127.0.0.1 -p 8082 -c-1",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/marsgis/mars3d-templates.git",
+    "directory": "mars3d-doc-practice"
+  },
+  "license": "Apache-2.0"
+}
