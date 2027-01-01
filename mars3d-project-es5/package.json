@@ -1,0 +1,69 @@
+{
+  "name": "mars3d-es5-project",
+  "version": "4.0.0",
+  "description": "Mars3D平台基础项目",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "serve": "http-server",
+    "build": "gulp build && node build/strip-dev-block.js",
+    "serve:dist": "http-server ./dist",
+    "lint": "eslint ./widgets*/**/*.{js,html} --fix"
+  },
+  "devDependencies": {
+    "@babel/core": "8.0.7",
+    "@babel/eslint-parser": "8.0.7",
+    "@babel/plugin-transform-runtime": "8.0.6",
+    "@babel/preset-env": "8.0.7",
+    "@babel/runtime": "8.0.7",
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "eslint-plugin-html": "^8.2.1",
+    "eslint-plugin-prettier": "^5.5.7",
+    "globals": "^17.14.0",
+    "gulp": "^5.0.1",
+    "gulp-babel": "^8.1.0",
+    "gulp-cheerio": "^1.0.0",
+    "gulp-clean-css": "^4.3.0",
+    "gulp-concat": "^2.6.1",
+    "gulp-html-minifier-terser": "^8.0.0",
+    "gulp-plumber": "^1.2.1",
+    "gulp-uglify": "^3.0.2",
+    "http-server": "^14.1.1",
+    "iconv-lite": "^0.7.0",
+    "javascript-obfuscator": "^5.11.0",
+    "mars3d": "~4.0.0",
+    "plugin-error": "^2.0.1",
+    "prettier": "^3.10.1",
+    "through2": "^5.0.13",
+    "uglify-js": "^3.19.3",
+    "vinyl": "^3.0.1",
+    "vinyl-sourcemaps-apply": "^0.2.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/marsgis/mars3d-templates.git"
+  },
+  "bugs": {
+    "url": "https://github.com/marsgis/mars3d-templates/issues",
+    "email": "wh@marsgis.cn"
+  },
+  "keywords": [
+    "marsgis",
+    "mars3d",
+    "cesium",
+    "webgl",
+    "gis",
+    "3dgis",
+    "webgis"
+  ],
+  "author": "火星科技",
+  "license": "Apache-2.0",
+  "homepage": "http://mars3d.cn",
+  "overrides": {
+    "gulp-cheerio": {
+      "cheerio": "^1.2.0"
+    }
+  }
+}

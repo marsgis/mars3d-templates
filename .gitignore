@@ -1,0 +1,46 @@
+# =========================================================
+# .gitignore · mars3d-templates（多技术栈模板合集）
+# 各子项目自带 .gitignore，本文件只兜底跨项目通用的依赖与产物。
+# =========================================================
+
+# ---------- 依赖 ----------
+node_modules/
+.pnpm-store/
+.yarn/
+# 锁文件策略：各子项目统一不提交 package-lock.json（与子项目 .gitignore 保持一致）
+package-lock.json
+
+# ---------- 构建与缓存产物 ----------
+dist/
+out/
+.angular/
+unpackage/
+.vite/
+*.tsbuildinfo
+coverage/
+playwright-report/
+test-results/
+
+# ---------- 缓存与日志 ----------
+.cache/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---------- 本地环境变量（模板中只保留示例值） ----------
+.env.local
+.env.*.local
+
+# ---------- 编辑器与系统文件 ----------
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

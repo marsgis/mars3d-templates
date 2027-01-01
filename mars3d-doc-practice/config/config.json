@@ -1,0 +1,36 @@
+{
+  "templateValues": {
+    "server_origin": "https://server.mars3d.cn",
+    "server_token": "mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
+  },
+  "scene": {
+    "center": {
+      "lat": 31.65326,
+      "lng": 117.073521,
+      "alt": 569.9,
+      "heading": 46.1,
+      "pitch": -37.6
+    },
+    "globe": {
+      "depthTestAgainstTerrain": false,
+      "baseColor": "#546a53"
+    }
+  },
+  "control": {
+    "homeButton": true
+  },
+  "basemaps": [
+    {
+      "name": "园区影像",
+      "type": "xyz",
+      "url": "{server_origin}/mars3d-server/xyz/img/{z}/{x}/{y}?key={server_token}",
+      "chinaCRS": "GCJ02",
+      "maximumLevel": 12,
+      "show": true
+    }
+  ],
+  "terrain": {
+    "show": false
+  },
+  "layers": []
+}
