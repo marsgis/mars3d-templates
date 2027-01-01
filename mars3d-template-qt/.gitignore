@@ -1,0 +1,30 @@
+# Qt / qmake 构建产物
+Makefile
+Makefile.*
+.qmake.stash
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.pdb
+*.ilk
+*.exp
+moc_*.cpp
+moc_predefs.h
+qrc_*.cpp
+ui_*.h
+debug/
+release/
+*.app/
+
+# IDE 本地配置
+*.pro.user
+*.pro.user.*
+CMakeLists.txt.user
+.qtc_clangd/
+
+# 系统文件
+.DS_Store
+Thumbs.db

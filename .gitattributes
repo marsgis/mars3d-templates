@@ -9,6 +9,7 @@
 # 第三方类库（上游产物，不做行尾归一）
 mars3d-project-es5/lib/**                            -text
 mars3d-template-electron/src/renderer/public/lib/**  -text
+mars3d-template-qt/web/lib/**                       -text -whitespace
 mars3d-template-uni-app/static/lib/**                -text
 
 # 二进制资源：明确按二进制处理，避免被误判为文本

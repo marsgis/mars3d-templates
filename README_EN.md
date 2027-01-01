@@ -2,7 +2,7 @@
   <img src="//mars3d.cn/logo.png" width="300px" />
 </p>
 
-<p align="center">Mars3D multi-stack project templates (Vanilla JS / Vue / React / Angular / Electron / uni-app)</p>
+<p align="center">Mars3D multi-stack project templates (Vanilla JS / Vue / React / Angular / Electron / Qt / uni-app)</p>
 
 <p align="center">
   <a target="_black" href="https://github.com/marsgis/mars3d">
@@ -39,6 +39,7 @@ The directories fall into three groups.
 | [mars3d-project-vue-app](./mars3d-project-vue-app/README.md) | Vue 3 + Vant + Vite 8 | Mobile H5 / APP project | `npm run dev` | <http://localhost:3003> |
 | [mars3d-template-angular](./mars3d-template-angular/README.md) | Angular 22 | Minimal template | `npm run start` | <http://localhost:4200> |
 | [mars3d-template-electron](./mars3d-template-electron/README.md) | Vue 3 + Electron 45 | Desktop (CS) template | `npm run dev` | Electron window |
+| [mars3d-template-qt](./mars3d-template-qt/README.md) | C++17 + Qt 6.6+ (qmake + QWebEngineView) | Desktop (CS) template (Qt) | Qt Creator, or `qmake` + `nmake`/`make` | Qt window |
 | [mars3d-template-es5](./mars3d-template-es5/README.md) | Vanilla JS (static) | Minimal template, no build step | `npm run serve` | <http://localhost:8081> |
 | [mars3d-template-react](./mars3d-template-react/README.md) | React 19 + Vite 8 | Minimal template | `npm run dev` | <http://localhost:5174> |
 | [mars3d-template-uni-app](./mars3d-template-uni-app/README.md) | uni-app | Mobile template (HBuilderX) | Run in HBuilderX | HBuilderX preview |
@@ -48,7 +49,7 @@ Ports are fixed per project so several templates can run at the same time. Chang
 
 ## Quick start
 
-Requirements: **Node.js ^22.22.3, ^24.15.0 or >=26.0.0** (required by Angular 22; Node 24 LTS recommended. Vite 8 projects need 20.19+, ES5 projects 18+), npm 10+, and a WebGL 2.0 capable browser.
+Requirements: **Node.js ^22.22.3, ^24.15.0 or >=26.0.0** (required by Angular 22; Node 24 LTS recommended. Vite 8 projects need 20.19+, ES5 projects 18+), npm 10+, and a WebGL 2.0 capable browser. The Qt template does not use Node.js: it requires Qt 6.6 or newer (Qt 6.8 LTS or newer recommended) with the Qt WebEngine module and a C++17 compiler (use an MSVC kit on Windows), plus Qt Creator optionally.
 
 Get the code:
 
@@ -74,6 +75,8 @@ npm run dev
 
 Then open <http://localhost:5173>.
 
+The Qt template does not use npm. Open `mars3d-template-qt/mars3d-template-qt.pro` in Qt Creator with a kit that provides Qt WebEngine, or build it with qmake; see the [Qt template README](./mars3d-template-qt/README.md) for command-line and packaging details.
+
 Build a production bundle:
 
 ```bash
@@ -81,7 +84,7 @@ npm run build      # output: dist/
 npm run preview    # preview the build locally (Vite projects)
 ```
 
-The ES5 project uses `npm run build` (gulp) and outputs `dist/`; the Angular template outputs `dist/angular/`; the Electron template uses `npm run build:win` / `build:mac` / `build:linux`.
+The ES5 project uses `npm run build` (gulp) and outputs `dist/`; the Angular template outputs `dist/angular/`; the Electron template uses `npm run build:win` / `build:mac` / `build:linux`; the Qt template is built with `qmake` and packaged with `windeployqt` (or `macdeployqt` on macOS), as described in its README.
 
 ## Repository layout
 
@@ -98,17 +101,19 @@ mars3d-templates/
 ├── mars3d-project-vue-app/
 ├── mars3d-template-angular/
 ├── mars3d-template-electron/
+├── mars3d-template-qt/
 ├── mars3d-template-es5/
 ├── mars3d-template-react/
 ├── mars3d-template-uni-app/
 └── mars3d-template-vue/
 ```
 
-Each sub-directory is a standalone project with its own `package.json`, configuration and README. A sub-project's `.gitignore` only covers its own special artifacts; shared rules live in the root `.gitignore`.
+Each sub-directory is a standalone project with its own build configuration (such as `package.json` or `.pro`), resources and README. A sub-project's `.gitignore` only covers its own special artifacts; shared rules live in the root `.gitignore`.
 
 ## FAQ
 
 - **Blank globe / 404 on Cesium assets** — Vite projects copy Cesium assets automatically via `vite-plugin-mars3d`; the first dev start can take a while. The ES5 template loads the SDK from `http://mars3d.cn/lib/` and needs network access.
+- **Qt template** — requires Qt 6.6 or newer with Qt WebEngine and a C++17 compiler; on Windows use an MSVC kit. The template README covers build, deployment and the local web asset layout.
 - **Port already in use** — run `npm run dev -- --port 5180`, or edit `server.port` in the project's `vite.config.ts`.
 - **uni-app** — open the directory with HBuilderX; there is no CLI dev script.
 
@@ -131,4 +136,4 @@ The **Mars3D SDK** used at runtime is licensed separately:
 - Free edition: Apache-2.0 plus additional terms — the page logo must be kept and the F12 console copyright notice must not be modified. Commercial use is allowed.
 - Commercial edition: removes the logo and lets you replace the console notice; purchase at <http://mars3d.cn/buy.html>.
 
-SDK files installed through npm (`node_modules/mars3d/`) are not part of this repository's open-source code and are governed by the SDK license. See each sub-project's README for details.
+SDK files installed through npm (`node_modules/mars3d/`) or bundled under `mars3d-template-qt/web/lib/` are not part of this repository's open-source code and are governed by the SDK license. See each sub-project's README for details.

@@ -2,7 +2,7 @@
   <img src="//mars3d.cn/logo.png" width="300px" />
 </p>
 
-<p align="center">Mars3D 多技术栈项目模板合集（原生 JS / Vue / React / Angular / Electron / uni-app）</p>
+<p align="center">Mars3D 多技术栈项目模板合集（原生 JS / Vue / React / Angular / Electron / Qt / uni-app）</p>
 
 <p align="center">
   <a target="_black" href="https://github.com/marsgis/mars3d">
@@ -42,6 +42,7 @@
 | [mars3d-project-vue-app](./mars3d-project-vue-app/README.md) | Vue 3 + Vant + Vite 8 | 移动端 H5 / APP 项目 | `npm run dev` | <http://localhost:3003> |
 | [mars3d-template-angular](./mars3d-template-angular/README.md) | Angular 22 | 最简模板 | `npm run start` | <http://localhost:4200> |
 | [mars3d-template-electron](./mars3d-template-electron/README.md) | Vue 3 + Electron 45 | 桌面端 CS 程序模板 | `npm run dev` | Electron 窗口 |
+| [mars3d-template-qt](./mars3d-template-qt/README.md) | C++17 + Qt 6.6+（qmake + QWebEngineView） | 桌面端 CS 程序模板（Qt 版） | Qt Creator 构建运行 / `qmake` + `nmake`/`make` | Qt 窗口 |
 | [mars3d-template-es5](./mars3d-template-es5/README.md) | 原生 JS（静态页面） | 最简模板，无需构建 | `npm run serve` | <http://localhost:8081> |
 | [mars3d-template-react](./mars3d-template-react/README.md) | React 19 + Vite 8 | 最简模板 | `npm run dev` | <http://localhost:5174> |
 | [mars3d-template-uni-app](./mars3d-template-uni-app/README.md) | uni-app | 移动端模板（HBuilderX） | HBuilderX 运行 | HBuilderX 内置浏览器 / 手机 |
@@ -56,6 +57,7 @@
 - Node.js：**推荐 Node 24 LTS**（Angular 22 要求 ^22.22.3、^24.15.0 或 >=26.0.0；Vite 8 项目要求 20.19+，ES5 项目 18+ 即可）
 - npm 10 及以上（或 pnpm / yarn）
 - 浏览器：Chrome / Edge 等支持 WebGL 2.0 的现代浏览器
+- Qt 模板：Qt 6.6 或更新版本（推荐 Qt 6.8 LTS 及以上，需安装 Qt WebEngine 组件）、支持 C++17 的编译器（Windows 推荐 MSVC Kit）、Qt Creator（可选），不需要 Node.js
 
 ### 2. 获取代码
 
@@ -83,6 +85,8 @@ npm run dev
 
 浏览器打开 <http://localhost:5173> 即可看到三维地球。
 
+Qt 模板不使用 npm：用 Qt Creator 打开 `mars3d-template-qt/mars3d-template-qt.pro`，选择带 Qt WebEngine 的 Kit 后构建运行；命令行方式与打包说明见 [Qt 模板 README](./mars3d-template-qt/README.md)。
+
 其他项目同理，只需替换目录名与启动命令（见上表）。
 
 ### 4. 构建生产包
@@ -93,7 +97,7 @@ npm run build      # 产物默认输出到 dist/
 npm run preview    # 本地预览构建产物（Vite 项目）
 ```
 
-`mars3d-project-es5` 使用 `npm run build`（gulp）生成 `dist/`；`mars3d-template-angular` 使用 `npm run build` 生成 `dist/angular/`；Electron 模板使用 `npm run build:win` / `build:mac` / `build:linux` 生成安装包。
+`mars3d-project-es5` 使用 `npm run build`（gulp）生成 `dist/`；`mars3d-template-angular` 使用 `npm run build` 生成 `dist/angular/`；Electron 模板使用 `npm run build:win` / `build:mac` / `build:linux` 生成安装包；Qt 模板使用 `qmake` 构建，并通过 `windeployqt` 打包，详见其 README。
 
 ## 仓库结构
 
@@ -110,13 +114,14 @@ mars3d-templates/
 ├── mars3d-project-vue-app/        # 移动端 H5 / APP 项目
 ├── mars3d-template-angular/       # Angular 最简模板
 ├── mars3d-template-electron/      # Electron 桌面端模板
+├── mars3d-template-qt/            # Qt + QWebEngineView 桌面端模板
 ├── mars3d-template-es5/           # 原生 JS 最简模板（静态页面）
 ├── mars3d-template-react/         # React 最简模板
 ├── mars3d-template-uni-app/       # uni-app 移动端模板
 └── mars3d-template-vue/           # Vue 最简模板
 ```
 
-每个子目录都是一份可独立使用的工程，包含自己的 `package.json`、配置与 README；子目录的 `.gitignore` 只负责该项目自身的特殊产物，通用规则由根目录 `.gitignore` 兜底。
+每个子目录都是一份可独立使用的工程，包含自己的构建配置（如 `package.json` 或 `.pro`）、资源与 README；子目录的 `.gitignore` 只负责该项目自身的特殊产物，通用规则由根目录 `.gitignore` 兜底。
 
 ## 环境与常见问题
 
@@ -129,6 +134,8 @@ mars3d-templates/
 | mars3d-template-vue / react / electron | 20.19+ | Vite 8 要求 |
 | mars3d-template-angular | 22.22.3+ / 24.15+ / 26+ | Angular 22 的 engines 要求 |
 | mars3d-project-es5 / template-es5 | 18+ | gulp 5 / http-server |
+
+Qt 模板不依赖 Node.js，要求 Qt 6.6 或更新版本（推荐 Qt 6.8 LTS 及以上，带 Qt WebEngine 组件）与 C++17 编译器；Windows 请使用 MSVC Kit，详见 [Qt 模板 README](./mars3d-template-qt/README.md)。
 
 ### 端口被占用
 
