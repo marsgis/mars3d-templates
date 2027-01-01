@@ -1,5 +1,5 @@
 <p align="center">
-<img src="//mars3d.cn/logo.png" width="300px" />
+<img src="./web/img/favicon/logo.png" width="100px" alt="Mars3D" />
 </p>
 
 <p align="center">基于 Qt Widgets + QWebEngineView 的 Mars3D🌎最简桌面项目模板</p>
@@ -80,7 +80,7 @@ mars3d-template-qt/
 │   ├── css/app.css
 │   ├── js/app.js              # 读取 config.json，创建 mars3d.Map
 │   ├── config/config.json     # Mars3D 场景、底图、地形与图层配置
-│   ├── img/                   # 模板图标与贴图
+│   ├── img/                   # 贴图及 img/favicon/（Logo 与 favicon 资源）
 │   └── lib/                   # 随附 Cesium / Mars3D / Turf 类库
 ├── README.md
 ├── LICENSE

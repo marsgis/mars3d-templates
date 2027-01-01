@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="//mars3d.cn/logo.png" width="300px" />
+  <img src="./logo.png" width="100px" />
 </p>
 
 <p align="center">Mars3D multi-stack project templates (Vanilla JS / Vue / React / Angular / Electron / Qt / uni-app)</p>
