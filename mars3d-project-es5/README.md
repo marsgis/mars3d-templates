@@ -163,16 +163,13 @@ npm run serve:dist  //测试dist运行状态
 ```html
 <!--第三方lib-->
 <script type="text/javascript" src="../lib/include-lib.js" libpath="../lib/"
-    include="font-awesome,turf,mars3d"></script>
+    include="font-awesome,mars3d"></script>
 ```
 该方式等价于（如不习惯include-lib.js，也可以改为下面演示的直接引入方式）： 
 
 ```html
 <!--对应font-awesome-->
 <link rel="stylesheet" href="../lib/fonts/font-awesome/css/font-awesome.min.css">
-
-<!--对应turf-->
-<script type="text/javascript" src="../lib/turf/turf.min.js"></script>
 
 <!--对应mars3d-->
 <link rel="stylesheet" href="../lib/Cesium/Widgets/widgets.css">
