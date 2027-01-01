@@ -1,5 +1,5 @@
 <p align="center">
-<img src="./web/img/favicon/logo.png" width="100px" alt="Mars3D" />
+<img src="./logo.png" width="100px" alt="Mars3D" />
 </p>
 
 <p align="center">基于 Qt Widgets + QWebEngineView 的 Mars3D🌎最简桌面项目模板</p>

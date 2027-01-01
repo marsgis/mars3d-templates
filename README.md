@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./logo.png" width="100px" />
+  <img src="./logo.png" width="100px" alt="Mars3D" />
 </p>
 
 <p align="center">Mars3D 多技术栈项目模板合集（原生 JS / Vue / React / Angular / Electron / Qt / uni-app）</p>

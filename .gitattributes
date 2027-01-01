@@ -18,6 +18,7 @@ mars3d-template-uni-app/static/lib/**                -text
 *.jpeg  binary
 *.gif   binary
 *.ico   binary
+*.icns  binary
 *.ttf   binary
 *.woff  binary
 *.woff2 binary

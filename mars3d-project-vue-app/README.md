@@ -1,5 +1,5 @@
 <p align="center">
-<img src="//mars3d.cn/logo.png" width="300px" />
+<img src="./logo.png" width="100px" alt="Mars3D" />
 </p>
 
 <p align="center">基于Vue3和Mars3D🌎开发的三维地球app</p>

@@ -1,5 +1,5 @@
  <p align="center">
-<img src="//mars3d.cn/logo.png" width="300px" />
+<img src="./logo.png" width="100px" alt="Mars3D" />
 </p>
 
 <p align="center">Mars3d development template based on Es5 traditional version</p>

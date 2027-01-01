@@ -1,3 +1,7 @@
+<p align="center">
+<img src="./logo.png" width="100px" alt="Mars3D" />
+</p>
+
 # Mars3D 文档实战 · 工厂园区
 
 本目录的源码与 [项目实战](http://mars3d.cn/docs/practice/) 的 12 课一一对应。网页通过 CDN 读取 Cesium、Mars3D 和配套样式，通过 Mars3D Server 读取园区数据。运行时保持联网，页面无需构建。

@@ -1,5 +1,5 @@
 <p align="center">
-<img src="//mars3d.cn/logo.png" width="300px" />
+<img src="./logo.png" width="100px" alt="Mars3D" />
 </p>
 
 <p align="center">基于 原生JS下widget模块 的 Mars3D基础项目系统（ES5版）</p>
