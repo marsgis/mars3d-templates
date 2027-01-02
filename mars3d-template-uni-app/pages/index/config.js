@@ -11,6 +11,7 @@ export const mapOptions = {
     shadows: false,
     removeDblClick: true,
     sceneMode: 3,
+    resolutionScale: "auto",
     showSun: true,
     showMoon: true,
     showSkyBox: true,
